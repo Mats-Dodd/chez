@@ -1,0 +1,12 @@
+{
+  "name": "api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build ./entrypoint.ts --outdir dist --target bun",
+    "dev": "bun --watch ./entrypoint.ts",
+    "lint": "cd ../.. && ultracite check apps/api",
+    "lint:fix": "cd ../.. && ultracite fix apps/api",
+    "check-types": "tsc --noEmit"
+  }
+}

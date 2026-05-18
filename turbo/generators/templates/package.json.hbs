@@ -1,0 +1,5 @@
+{ "name": "@repo/{{name}}", "version": "0.0.0", "private": true, "license":
+"MIT", "scripts": { "check-types": "tsgo --noEmit", "check":
+"effect-language-service diagnostics --project tsconfig.json", "clean": "rm -rf
+node_modules .turbo" }, "devDependencies": { "@repo/typescript-config":
+"workspace:*" }, "publishConfig": { "access": "public" } }
